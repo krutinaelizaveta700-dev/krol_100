@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Барабанный фестиваль кроликов</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+  <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+  <header class="header red-bg">
+      <div class="container header__wrapper">
+          <img src="img/header-rabbit.png" alt="Белый кролик" class="header__rabbit" id="movingRabbit">
+          <div class="header__drums">
+              <img src="img/drum1.png" alt="Барабан" class="header__drum">
+              <img src="img/drum2.png" alt="Барабан" class="header__drum header__drum--center">
+              <img src="img/drum3.png" alt="Барабан" class="header__drum">
+          </div>
+      </div>
+  </header>
+
+  <section class="footprints" id="footprints">
+    <h2 class="subtitle">
+      Жми!!!
+    </h2>
+    <a id="clearFootprints" class="footprints__clear-btn clear-btn">Очистить</a>
+  </section>
+
+  <section class="broke red-bg">
+    <div class="broke__field">
+      <h2 class="broke__subtitle subtitle">
+        Разбей бокал
+      </h2>
+      <img src="img/glass.png" alt="Бокал целый" class="broke__glass"
+      onclick="this.src='img/glass-broken.png'">
+      <img src="img/rabbit-glass.png" alt="Черный кролик" class="broke__rabbit">
+    </div>
+  </section>
+
+  <section class="collect-me">
+    <div class="collect-me__container" id="dragArea">
+      <h2 class="subtitle collect-me__subtitle">
+        Собери меня!
+      </h2>
+      <img src="img/eye1-part.png"
+            class="collect-me__drag-item collect-me__drag-item--1"
+            data-id="1"
+            style="left: 140px; top: 400px;">
+      <img src="img/eye2-part.png"
+            class="collect-me__drag-item collect-me__drag-item--2"
+            data-id="2"
+            style="left: 50px; top: 350px;">
+      <img src="img/ear1-part.png"
+            class="collect-me__drag-item collect-me__drag-item--3"
+            data-id="3"
+            style="left: 130px; top: 520px;">
+      <img src="img/ear2-part.png"
+            class="collect-me__drag-item collect-me__drag-item--4"
+            data-id="4"
+            style="left: 0; top: 540px;">
+    </div>
+  </section>
+
+  <section class="offer">
+    <h1 class="title">
+      бАРАБАННЫЙ<br>
+      ФЕСТИВАЛЬ<br>
+      КРОЛИКОВ
+    </h1>
+    <div class="offer__bg offer__bg--top"></div>
+    <div class="offer__bg offer__bg--bottom"></div>
+  </section>
+
+  <section class="collect-carrots">
+    <h2 class="subtitle collect-carrots__subtitle">
+      Собери морковь!
+    </h2>
+    <div class="collect-carrots__area" id="carrotsArea"></div>
+    <div class="collect-carrots__info">
+      <div class="collect-carrots__score">
+        <span id="carrotScore">0</span>
+      </div>
+      <a id="resetCarrotBtn" class="collect-carrots__clear-btn clear-btn">Начать заново</a>
+    </div>
+  </section>
+
+  <section class="tasks">
+    <div class="tasks__slider">
+      <div class="tasks__slider-track">
+        <div class="tasks__slide">
+          <img src="img/note.png" alt="">
+        </div>
+        <div class="tasks__slide">
+          <img src="img/drum.png" alt="">
+        </div>
+        <div class="tasks__slide">
+          <img src="img/heart.png" alt="">
+        </div>
+      </div>
+      <div class="tasks__pointer"></div>
+    </div>
+  </section>
+
+  <section class="notes">
+    <h2 class="subtitle notes__subtitle">
+      Расставь ноты как хочешь!
+    </h2>
+    <div class="notes__drag-area" id="dragNotesArea">
+      <div class="notes__zone" id="specialZone">
+        <div class="notes__stripes">
+          <div class="notes__stripe"></div>
+          <div class="notes__stripe"></div>
+          <div class="notes__stripe"></div>
+          <div class="notes__stripe"></div>
+        </div>
+      </div>
+
+      <img src="img/note-double.png" alt="Нота"
+            class="notes__img draggable-image"
+            data-id="1"
+            style="left: 150px; bottom: 60px;">
+
+      <img src="img/note-along.png" alt="Нота"
+            class="notes__img draggable-image"
+            data-id="2"
+            style="left: 350px; bottom: 60px;">
+
+      <img src="img/note-double.png" alt="Нота"
+            class="notes__img draggable-image"
+            data-id="3"
+            style="left: 500px; bottom: 60px;">
+
+      <img src="img/note-along.png" alt="Нота"
+            class="notes__img draggable-image"
+            data-id="4"
+            style="left: 700px; bottom: 60px;">
+
+      <img src="img/note-double.png" alt="Нота"
+            class="notes__img draggable-image"
+            data-id="5"
+            style="left: 850px; bottom: 60px;">
+
+      <img src="img/note-along.png" alt="Нота"
+            class="notes__img draggable-image"
+            data-id="6"
+            style="left: 1050px; bottom: 60px;">
+    </div>
+  </section>
+
+  <footer class="footer">
+    <h2 class="subtitle footer__subtitle">
+      Выбери сердце
+    </h2>
+    <div class="footer__wrapper">
+      <img src="img/heart.png" alt="Сердце-предсказание 1" class="footer__heart footer__heart_1">
+      <img src="img/heart.png" alt="Сердце-предсказание 2" class="footer__heart footer__heart_2">
+      <img src="img/heart.png" alt="Сердце-предсказание 3" class="footer__heart footer__heart_3">
+      <img src="img/heart.png" alt="Сердце-предсказание 4" class="footer__heart footer__heart_4">
+      <img src="img/heart.png" alt="Сердце-предсказание 5" class="footer__heart footer__heart_5">
+    </div>
+    <div class="footer__prediction-area" id="predictionArea">
+      <a id="clearButton" class="footer__clear-btn clear-btn">Очистить</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
